@@ -1,0 +1,449 @@
+{
+  "config": {
+    "project_root": "C:\\Users\\jayan\\Study Materials\\ml_alpha_portfolio\\ml-alpha-portfolio-model",
+    "horizon": 21,
+    "execution_lag": 0,
+    "top_n": 10,
+    "cost_bps_per_side": 20.0,
+    "hold_rank": 20,
+    "sector_cap": null,
+    "check_tradability": true,
+    "capital": 500000.0,
+    "whole_shares": true,
+    "dp_charge_per_sell": 20.0,
+    "min_trade_pct_nav": 0.005,
+    "hold_rank_grid": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "cost_grid_bps": [
+      10.0,
+      20.0,
+      30.0
+    ],
+    "cess": 0.04,
+    "market_close_ist": "15:30",
+    "phase3_status": "PAPER_TRADE"
+  },
+  "phase3_decision": {
+    "model": "ic_linear",
+    "feature_set": "lit5",
+    "train_days": 126,
+    "deployable": false,
+    "status": "PAPER_TRADE",
+    "gate": {
+      "eligible": true,
+      "selection NW t >= 2.0": true,
+      "hold-out IC > 0": false
+    },
+    "holdout_ic": -0.026972354411256,
+    "reasons": [
+      "eligible: ic_linear/base18/126d, ic_linear/base18+new6/126d, ic_linear/lit5/126d",
+      "best Newey-West t = 2.47; within 0.3: ic_linear/lit5/126d",
+      "selected ic_linear/lit5/126d: IC 0.0394, NW t 2.47, excess vs EW +5.45%/yr (IR 0.41), spread +1.38%/21d, turnover 67%",
+      "deployment gate: eligible PASS, selection NW t >= 2.0 PASS, hold-out IC > 0 FAIL (hold-out IC -0.0270)"
+    ]
+  },
+  "input_checks": {
+    "phase3_metrics_file": "phase3_metrics_20261214.json",
+    "live_date": "2026-12-14",
+    "status": "PAPER_TRADE",
+    "model": "ic_linear/lit5/126d",
+    "oos_rows": 243046,
+    "oos_dates": "2016-12-29 -> 2026-11-11 (2436)",
+    "members_per_date_min": 98,
+    "rebalances": 116,
+    "phase3_rebalances": 116,
+    "panel_last_date": "2026-12-11",
+    "live_scores_date": "2026-12-14",
+    "benchmarks": [
+      "PIT EW universe",
+      "NIFTY100 EW TRI",
+      "NIFTY 100 TRI"
+    ],
+    "missing_benchmarks": [],
+    "max_gap_adjusted_vs_actual_last_close": 0.0
+  },
+  "consistency_top10": [
+    {
+      "index": "net_cagr",
+      "phase3": 0.18349077788955026,
+      "phase4": 0.18349077788955004,
+      "abs_diff": 2.220446049250313e-16
+    },
+    {
+      "index": "ann_vol",
+      "phase3": 0.23150584469210392,
+      "phase4": 0.23150584469210392,
+      "abs_diff": 0.0
+    },
+    {
+      "index": "max_dd",
+      "phase3": -0.3735440020458384,
+      "phase4": -0.3735440020458388,
+      "abs_diff": 4.440892098500626e-16
+    },
+    {
+      "index": "turnover",
+      "phase3": 0.6550283053854666,
+      "phase4": 0.6550283053854666,
+      "abs_diff": 0.0
+    },
+    {
+      "index": "cost_drag",
+      "phase3": 0.031377209014894616,
+      "phase4": 0.031377209014894616,
+      "abs_diff": 0.0
+    },
+    {
+      "index": "excess_ann_vs_ew",
+      "phase3": 0.03315380177885012,
+      "phase4": 0.03315380177885009,
+      "abs_diff": 2.7755575615628914e-17
+    },
+    {
+      "index": "excess_ann_vs_nifty100_tri",
+      "phase3": 0.047128013412066586,
+      "phase4": 0.0471280134120665,
+      "abs_diff": 8.326672684688674e-17
+    }
+  ],
+  "consistency_hold_rank_20": [
+    {
+      "index": "net_cagr",
+      "phase3": 0.173327364905278,
+      "phase4": 0.173327364905278,
+      "abs_diff": 0.0
+    },
+    {
+      "index": "turnover",
+      "phase3": 0.4721524714032381,
+      "phase4": 0.4721524714032381,
+      "abs_diff": 0.0
+    },
+    {
+      "index": "cost_drag",
+      "phase3": 0.022674841742636852,
+      "phase4": 0.022674841742636852,
+      "abs_diff": 0.0
+    },
+    {
+      "index": "excess_ann_vs_ew",
+      "phase3": 0.025351293726235583,
+      "phase4": 0.025351293726235583,
+      "abs_diff": 0.0
+    }
+  ],
+  "performance_full_daily": [
+    {
+      "index": "Strategy (ledger)",
+      "total_return": 3.6177936109831936,
+      "cagr": 0.1662232699970867,
+      "ann_vol": 0.2087917933010938,
+      "sharpe": 0.8576895705528381,
+      "sortino": 1.1785817573661235,
+      "max_dd": -0.45319005026965853,
+      "beta_of_strategy": NaN,
+      "tracking_error": NaN
+    },
+    {
+      "index": "PIT EW universe",
+      "total_return": 3.0439596031985445,
+      "cagr": 0.15077281692619504,
+      "ann_vol": 0.16842323016041796,
+      "sharpe": 0.9363169311470588,
+      "sortino": 1.2737723152055447,
+      "max_dd": -0.4001112201574881,
+      "beta_of_strategy": 1.038791617889252,
+      "tracking_error": 0.11413532581394124
+    },
+    {
+      "index": "NIFTY100 EW TRI",
+      "total_return": 2.713210864958694,
+      "cagr": 0.1409457892611885,
+      "ann_vol": 0.1659229270704926,
+      "sharpe": 0.8951017598394936,
+      "sortino": 1.2108732782611777,
+      "max_dd": -0.4103314071884169,
+      "beta_of_strategy": 1.0479566653302077,
+      "tracking_error": 0.11585793526347757
+    },
+    {
+      "index": "NIFTY 100 TRI",
+      "total_return": 2.6299260687254513,
+      "cagr": 0.13834737718612722,
+      "ann_vol": 0.16158128686081785,
+      "sharpe": 0.9002977908117096,
+      "sortino": 1.2432922504116597,
+      "max_dd": -0.3792278193928281,
+      "beta_of_strategy": 1.031529566097525,
+      "tracking_error": 0.1258535679273435
+    }
+  ],
+  "excess_full_periods": [
+    {
+      "index": "PIT EW universe",
+      "excess_ann": 0.02327478751697831,
+      "info_ratio": 0.18733309838059775,
+      "hit_rate": 0.49137931034482757,
+      "t_stat": 0.5824422725951379,
+      "periods": 116.0
+    },
+    {
+      "index": "NIFTY100 EW TRI",
+      "excess_ann": 0.03281746710024135,
+      "info_ratio": 0.2587794123131073,
+      "hit_rate": 0.4827586206896552,
+      "t_stat": 0.8045778899266369,
+      "periods": 116.0
+    },
+    {
+      "index": "NIFTY 100 TRI",
+      "excess_ann": 0.039444102865345686,
+      "info_ratio": 0.2986103173823706,
+      "hit_rate": 0.5086206896551724,
+      "t_stat": 0.9284172064628421,
+      "periods": 116.0
+    }
+  ],
+  "performance_holdout_daily": [
+    {
+      "index": "Strategy (ledger)",
+      "total_return": -0.05937917607366461,
+      "cagr": -0.059418613784097074,
+      "ann_vol": 0.19839219699656696,
+      "sharpe": -0.21833723500195515,
+      "sortino": -0.2984290267138448,
+      "max_dd": -0.1890280885120098,
+      "beta_of_strategy": NaN,
+      "tracking_error": NaN
+    },
+    {
+      "index": "PIT EW universe",
+      "total_return": 0.08141615538575286,
+      "cagr": 0.08147413228001144,
+      "ann_vol": 0.1580837731755466,
+      "sharpe": 0.5881883214854292,
+      "sortino": 0.8214680887784026,
+      "max_dd": -0.13152001976909522,
+      "beta_of_strategy": 1.0560967755583215,
+      "tracking_error": 0.10754168431955215
+    },
+    {
+      "index": "NIFTY100 EW TRI",
+      "total_return": 0.07177024539522558,
+      "cagr": 0.07182112758604497,
+      "ann_vol": 0.1584048068953705,
+      "sharpe": 0.529110276466983,
+      "sortino": 0.7378956478350238,
+      "max_dd": -0.1344459142721638,
+      "beta_of_strategy": 1.048692728869374,
+      "tracking_error": 0.10873719238529586
+    },
+    {
+      "index": "NIFTY 100 TRI",
+      "total_return": 0.024894775116243162,
+      "cagr": 0.0249120369808864,
+      "ann_vol": 0.1498031185370054,
+      "sharpe": 0.24344228189601613,
+      "sortino": 0.34652746971624565,
+      "max_dd": -0.14912020070185095,
+      "beta_of_strategy": 1.0020699547298315,
+      "tracking_error": 0.12971347618434628
+    }
+  ],
+  "excess_holdout_periods": [
+    {
+      "index": "PIT EW universe",
+      "excess_ann": -0.11154562604850117,
+      "info_ratio": -2.056907192154528,
+      "hit_rate": 0.4,
+      "t_stat": -1.8776907797294138,
+      "periods": 10.0
+    },
+    {
+      "index": "NIFTY100 EW TRI",
+      "excess_ann": -0.10618274259078903,
+      "info_ratio": -1.7208327975005218,
+      "hit_rate": 0.4,
+      "t_stat": -1.5708982348095926,
+      "periods": 10.0
+    },
+    {
+      "index": "NIFTY 100 TRI",
+      "excess_ann": -0.053601373322871376,
+      "info_ratio": -0.600091278661348,
+      "hit_rate": 0.3,
+      "t_stat": -0.5478058831415649,
+      "periods": 10.0
+    }
+  ],
+  "trading_activity": {
+    "rebalances": 116,
+    "trades": 1343,
+    "trades per rebalance": 11.577586206896552,
+    "new names per rebalance (avg, excl. first)": 4.565217391304348,
+    "one-way turnover per rebalance (avg, excl. first)": 0.4645562392599498,
+    "annual cost drag (% of NAV)": 0.023647267351618095,
+    "total costs paid (\u20b9)": 279650.39247781294,
+    "average cash after rebalancing (% NAV)": 0.008927968145461363,
+    "sell reasons": {
+      "fell below rank 20": 518,
+      "trim to equal weight": 112,
+      "left the index": 6,
+      "exit value (merged/delisted)": 1
+    }
+  },
+  "tax": {
+    "share of realised gains that are short-term": 1.0,
+    "pre-tax CAGR (ledger)": 0.16599394182911653,
+    "post-tax CAGR (ledger, tax paid yearly)": 0.13566220332251322,
+    "tax drag (CAGR points)": 0.030331738506603312,
+    "NIFTY 100 TRI CAGR (pre-tax; an index fund defers most tax)": 0.13834737718612722,
+    "final NAV pre-tax (\u20b9)": 2304383.5199385,
+    "final NAV post-tax (\u20b9)": 1772814.685136889
+  },
+  "closed_positions": {
+    "closed positions": 525.0,
+    "median days held": 58.0,
+    "held > 365 days (long-term for tax)": 0.0,
+    "exit: fell below rank 20": 0.9866666666666667,
+    "exit: left the index": 0.011428571428571429,
+    "exit: merged/delisted": 0.0019047619047619048
+  },
+  "live": {
+    "entry_date": "2026-12-14 00:00:00",
+    "ref_day": "2026-12-11 00:00:00",
+    "due": true,
+    "nav": 500000.0,
+    "next_due_if_holding": null,
+    "cash_after": 970.9792000000442,
+    "next_rebalance": "2027-01-13 00:00:00",
+    "next_rebalance_note": " (ESTIMATE: nse_holidays.csv has no NSE holidays for 2027)"
+  },
+  "checks": [
+    {
+      "index": 0,
+      "object": "frictionless",
+      "check": "cash never negative (\u20b91 rounding tolerance)",
+      "passed": true
+    },
+    {
+      "index": 1,
+      "object": "frictionless",
+      "check": "never more than 10 names (plus forced holds)",
+      "passed": true
+    },
+    {
+      "index": 2,
+      "object": "frictionless",
+      "check": "every buy is an index member on its date",
+      "passed": true
+    },
+    {
+      "index": 3,
+      "object": "frictionless",
+      "check": "trades only on rebalance dates",
+      "passed": true
+    },
+    {
+      "index": 4,
+      "object": "frictionless",
+      "check": "weights sum to <= 100%",
+      "passed": true
+    },
+    {
+      "index": 5,
+      "object": "frictionless",
+      "check": "NAV has no gaps or NaN",
+      "passed": true
+    },
+    {
+      "index": 6,
+      "object": "strategy",
+      "check": "cash never negative (\u20b91 rounding tolerance)",
+      "passed": true
+    },
+    {
+      "index": 7,
+      "object": "strategy",
+      "check": "never more than 10 names (plus forced holds)",
+      "passed": true
+    },
+    {
+      "index": 8,
+      "object": "strategy",
+      "check": "every buy is an index member on its date",
+      "passed": true
+    },
+    {
+      "index": 9,
+      "object": "strategy",
+      "check": "trades only on rebalance dates",
+      "passed": true
+    },
+    {
+      "index": 10,
+      "object": "strategy",
+      "check": "weights sum to <= 100%",
+      "passed": true
+    },
+    {
+      "index": 11,
+      "object": "strategy",
+      "check": "NAV has no gaps or NaN",
+      "passed": true
+    },
+    {
+      "index": 12,
+      "object": "post-tax",
+      "check": "cash never negative (\u20b91 rounding tolerance)",
+      "passed": true
+    },
+    {
+      "index": 13,
+      "object": "post-tax",
+      "check": "never more than 10 names (plus forced holds)",
+      "passed": true
+    },
+    {
+      "index": 14,
+      "object": "post-tax",
+      "check": "every buy is an index member on its date",
+      "passed": true
+    },
+    {
+      "index": 15,
+      "object": "post-tax",
+      "check": "trades only on rebalance dates",
+      "passed": true
+    },
+    {
+      "index": 16,
+      "object": "post-tax",
+      "check": "weights sum to <= 100%",
+      "passed": true
+    },
+    {
+      "index": 17,
+      "object": "post-tax",
+      "check": "NAV has no gaps or NaN",
+      "passed": true
+    },
+    {
+      "index": 18,
+      "object": "phase3",
+      "check": "period engine reproduces Phase 3 (top 10 and hold_rank 20)",
+      "passed": true
+    },
+    {
+      "index": 19,
+      "object": "live",
+      "check": "live portfolio has 10 members of the live date",
+      "passed": true
+    }
+  ]
+}
