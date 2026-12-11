@@ -210,7 +210,11 @@ notebooks/*.csv
 
 
 # ML Alpha data pipeline
-data/
+data/*
+!data/reference/
+results/wf_cache/
+notebooks/.ipynb_checkpoints/
+notebooks/iframe_figures/
 data_backup/
 logs/
 notebooks/data/

@@ -1,0 +1,175 @@
+ticker,sector
+INDIGO,Airlines
+ASHOKLEY,Auto & Auto Ancillary
+BAJAJ-AUTO,Auto & Auto Ancillary
+BHARATFORG,Auto & Auto Ancillary
+BOSCHLTD,Auto & Auto Ancillary
+EICHERMOT,Auto & Auto Ancillary
+HEROMOTOCO,Auto & Auto Ancillary
+HYUNDAI,Auto & Auto Ancillary
+M&M,Auto & Auto Ancillary
+MARUTI,Auto & Auto Ancillary
+MOTHERSON,Auto & Auto Ancillary
+MRF,Auto & Auto Ancillary
+TMCV,Auto & Auto Ancillary
+TMPV,Auto & Auto Ancillary
+TVSMOTOR,Auto & Auto Ancillary
+AXISBANK,Banking
+BANDHANBNK,Banking
+BANKBARODA,Banking
+CANBK,Banking
+HDFCBANK,Banking
+ICICIBANK,Banking
+IDBI,Banking
+INDUSINDBK,Banking
+IOB,Banking
+KOTAKBANK,Banking
+PNB,Banking
+SBIN,Banking
+UNIONBANK,Banking
+YESBANK,Banking
+ACC,Cement
+AMBUJACEM,Cement
+GRASIM,Cement
+SHREECEM,Cement
+ULTRACEMCO,Cement
+ADANIENT,Commodities
+SOLARINDS,Commodities
+SRF,Commodities
+UPL,Commodities
+ASIANPAINT,Consumer Discretionary
+BERGEPAINT,Consumer Discretionary
+DMART,Consumer Discretionary
+HAVELLS,Consumer Discretionary
+RAJESHEXPO,Consumer Discretionary
+TITAN,Consumer Discretionary
+TRENT,Consumer Discretionary
+WHIRLPOOL,Consumer Discretionary
+ETERNAL,Consumer Services
+IRCTC,Consumer Services
+JUBLFOOD,Consumer Services
+NAUKRI,Consumer Services
+NYKAA,Consumer Services
+SUNTV,Consumer Services
+ZEEL,Consumer Services
+AWL,FMCG
+BRITANNIA,FMCG
+COLPAL,FMCG
+DABUR,FMCG
+EMAMILTD,FMCG
+GODREJCP,FMCG
+GSKCONS,FMCG
+HINDUNILVR,FMCG
+ITC,FMCG
+MARICO,FMCG
+NESTLEIND,FMCG
+PGHH,FMCG
+PIDILITIND,FMCG
+TATACONSUM,FMCG
+UBL,FMCG
+UNITDSPR,FMCG
+VBL,FMCG
+ABCAPITAL,Financial Services
+BAJAJFINSV,Financial Services
+BAJAJHFL,Financial Services
+BAJAJHLDNG,Financial Services
+BAJFINANCE,Financial Services
+BSE,Financial Services
+CHOLAFIN,Financial Services
+HDFC,Financial Services
+HDFCAMC,Financial Services
+IRFC,Financial Services
+JIOFIN,Financial Services
+LICHSGFIN,Financial Services
+MUTHOOTFIN,Financial Services
+PEL,Financial Services
+PFC,Financial Services
+RECLTD,Financial Services
+SAMMAANCAP,Financial Services
+SBICARD,Financial Services
+SHRIRAMFIN,Financial Services
+TATACAP,Financial Services
+APOLLOHOSP,Healthcare
+MAXHEALTH,Healthcare
+INDHOTEL,Hospitality
+HCLTECH,IT
+INFY,IT
+LTM,IT
+LTTS,IT
+MINDTREE,IT
+MPHASIS,IT
+OFSS,IT
+TCS,IT
+TECHM,IT
+WIPRO,IT
+ABB,Industrials
+BEL,Industrials
+BHEL,Industrials
+CGPOWER,Industrials
+CUMMINSIND,Industrials
+ENRIN,Industrials
+HAL,Industrials
+HONAUT,Industrials
+LT,Industrials
+MAZDOCK,Industrials
+POLYCAB,Industrials
+POWERINDIA,Industrials
+RVNL,Industrials
+SIEMENS,Industrials
+GICRE,Insurance
+HDFCLIFE,Insurance
+ICICIGI,Insurance
+ICICILIFE,Insurance
+LICI,Insurance
+NIACL,Insurance
+SBILIFE,Insurance
+ADANIPORTS,Logistics
+CONCOR,Logistics
+COALINDIA,Metals & Mining
+HINDALCO,Metals & Mining
+HINDZINC,Metals & Mining
+JINDALSTEL,Metals & Mining
+JSWSTEEL,Metals & Mining
+NMDC,Metals & Mining
+TATASTEEL,Metals & Mining
+VEDL,Metals & Mining
+ATGL,Oil & Gas
+BPCL,Oil & Gas
+CAIRN,Oil & Gas
+CASTROLIND,Oil & Gas
+GAIL,Oil & Gas
+HINDPETRO,Oil & Gas
+IGL,Oil & Gas
+IOC,Oil & Gas
+OIL,Oil & Gas
+ONGC,Oil & Gas
+PETRONET,Oil & Gas
+RELIANCE,Oil & Gas
+ALKEM,Pharma
+AUROPHARMA,Pharma
+BIOCON,Pharma
+CIPLA,Pharma
+DIVISLAB,Pharma
+DRREDDY,Pharma
+GLAND,Pharma
+GLAXO,Pharma
+GLENMARK,Pharma
+LUPIN,Pharma
+MANKIND,Pharma
+SUNPHARMA,Pharma
+TORNTPHARM,Pharma
+ZYDUSLIFE,Pharma
+ADANIENSOL,Power & Utilities
+ADANIGREEN,Power & Utilities
+ADANIPOWER,Power & Utilities
+JSWENERGY,Power & Utilities
+NHPC,Power & Utilities
+NTPC,Power & Utilities
+POWERGRID,Power & Utilities
+TATAPOWER,Power & Utilities
+DLF,Real Estate
+GODREJPROP,Real Estate
+LODHA,Real Estate
+BHARTIARTL,Telecommunication
+IDEA,Telecommunication
+INDUSTOWER,Telecommunication

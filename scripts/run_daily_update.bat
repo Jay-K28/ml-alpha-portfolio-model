@@ -1,5 +1,6 @@
 @echo off
 cd /d "%~dp0.."
+python scripts\update_benchmarks.py
 python scripts\update_prices.py
 if errorlevel 1 exit /b 1
 python scripts\update_news.py
